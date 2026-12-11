@@ -25,7 +25,6 @@ My Biodata
 
 ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=j25awaczl8oe6axaahevigpi4&theme=transparent&duration=1&footer=wave)
 
-![](https://spotify-recently-played-readme.vercel.app/api?user=j25awaczl8oe6axaahevigpi4)
 
 ---
 
