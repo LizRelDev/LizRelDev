@@ -25,6 +25,7 @@ My Biodata
 
 ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=j25awaczl8oe6axaahevigpi4&theme=transparent&duration=1&footer=wave)
 
+![](https://spotify-github-profile.kittinanx.com/api/view.svg?uid=j25awaczl8oe6axaahevigpi4&redirect=true][https://spotify-github-profile.kittinanx.com/api/view.svg?uid=j25awaczl8oe6axaahevigpi4&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=true&bar_color=53b14f&bar_color_cover=true)
 
 ---
 
